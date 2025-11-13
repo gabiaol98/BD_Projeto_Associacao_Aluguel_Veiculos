@@ -226,10 +226,6 @@ Este projeto demonstra competências em:
 - GitHub: [@gabiaol98](https://github.com/gabiaol98)
 - LinkedIn: [Gabriela Lima](https://www.linkedin.com/in/gabriela-lima-69a994289/)
 
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
 ---
 
 ⭐ Se este projeto foi útil, considere dar uma estrela!
